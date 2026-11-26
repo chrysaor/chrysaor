@@ -1,46 +1,31 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=61BFAD&height=300&section=header&text=Repository&fontSize=90&desc=by%20chrysaor&descAlign=68&descAlignY=58&fontAlignY=37&fontColor=FFFFFF)
+# Jaewoo Kim
 
-Languages<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=Rust&logoColor=white">
+Backend & AI Platform Engineer in Tokyo · 14 years in payments and platform backends.
+I design engineering environments where coding agents ship production-grade changes safely:
+explicit rules, one verification gate, and human checkpoints where they matter.
 
-Frameworks<br>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=FastAPI&logoColor=white">
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=Flask&logoColor=white">
-<img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=Spring&logoColor=white">
+### Featured
 
-Databases<br>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=MongoDB&logoColor=white">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white">
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=Redis&logoColor=white">
+**[JayPay](https://github.com/chrysaor/JayPay)** — wallet payment platform, developed and refactored with coding agents
+- 11 Spring Boot services in a hexagonal layout, Kafka + Axon sagas, Keycloak, OpenTelemetry
+- Runs on Docker Compose and on Kubernetes (Helm, Argo CD), AWS in Terraform
+- Agents work issue → test → PR under `CLAUDE.md`; `make verify` gates contracts, docs, charts and security scans
+- 70+ merged PRs, 4 releases, decision records and retrospectives for every bug that slipped through
 
-Infrastructure<br>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white">
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=Kubernetes&logoColor=white">
+**[oncalendar](https://github.com/chrysaor/oncalendar)** — Rust parser for systemd `OnCalendar=` expressions
 
-Sub stacks<br>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=Android&logoColor=white">
-<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=Vue.js&logoColor=white">
+### Experience
 
-Interesting stacks<br>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=Flutter&logoColor=white">
+- **Mobilus** (Tokyo) — Backend Developer · 2026–
+- **Growth xPartners** (Tokyo) — Software Engineer · 2025–2026
+- **Neosapience** (Seoul, AI voice) — Senior Software Engineer · 2022–2025
+- **Influential** — Senior SWE · microservice backend, recommendation system and data pipelines
+- **KOLON BENIT** — microservice backend and payment integration for an O2O service in China
+- **SK planet** — ONE store in-app purchase platform, Android security platform
+- Patent: mobile payment processing system · MEng Big Data (SKKU) · AWS SAA
 
-Etc<br>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white">
-<img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=Slack&logoColor=white">
+### Stack
 
-<!--
-**chrysaor/chrysaor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java/Spring · Python/FastAPI · Rust · Kafka · PostgreSQL · Kubernetes · Terraform · Claude Code
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 [LinkedIn](https://www.linkedin.com/in/jaewoo-kim-84b1a327)
