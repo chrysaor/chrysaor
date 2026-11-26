@@ -10,7 +10,7 @@ explicit rules, one verification gate, and human checkpoints where they matter.
 - 11 Spring Boot services in a hexagonal layout, Kafka + Axon sagas, Keycloak, OpenTelemetry
 - Runs on Docker Compose and on Kubernetes (Helm, Argo CD), AWS in Terraform
 - Agents work issue → test → PR under `CLAUDE.md`; `make verify` gates contracts, docs, charts and security scans
-- 70+ merged PRs, 4 releases, decision records and retrospectives for every bug that slipped through
+- 50+ merged PRs since the rebuild, 4 releases, decision records and retrospectives for every bug that slipped through
 
 **[oncalendar](https://github.com/chrysaor/oncalendar)** — Rust parser for systemd `OnCalendar=` expressions
 
