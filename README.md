@@ -22,7 +22,7 @@ explicit rules, one verification gate, and human checkpoints where they matter.
 - **Influential** — Senior SWE · microservice backend, recommendation system and data pipelines
 - **KOLON BENIT** — microservice backend and payment integration for an O2O service in China
 - **SK planet** — ONE store in-app purchase platform, Android security platform
-- Patent: mobile payment processing system · MEng Big Data (SKKU) · AWS SAA
+- Patent: mobile payment processing system · AWS SAA
 
 ### Stack
 
