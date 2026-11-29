@@ -1,6 +1,6 @@
 # Jaewoo Kim
 
-Backend & AI Platform Engineer in Tokyo · 14 years in payments and platform backends.
+Backend & AI Platform Engineer in Tokyo · 15 years in payments and platform backends.
 I design engineering environments where coding agents ship production-grade changes safely:
 explicit rules, one verification gate, and human checkpoints where they matter.
 
