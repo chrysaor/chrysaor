@@ -6,11 +6,12 @@ explicit rules, one verification gate, and human checkpoints where they matter.
 
 ### Featured
 
-**[JayPay](https://github.com/chrysaor/JayPay)** — wallet payment platform, developed and refactored with coding agents
-- 11 Spring Boot services in a hexagonal layout, Kafka + Axon sagas, Keycloak, OpenTelemetry
+**[jaypay-rs](https://github.com/chrysaor/jaypay-rs)** — wallet payment platform in Rust, rewritten from [the Java version](https://github.com/chrysaor/JayPay) with coding agents
+- 8 Rust services in a hexagonal layout on axum and sqlx; sagas, deadlines, outbox and inbox on PostgreSQL in place of Axon; Kafka, Keycloak, OpenTelemetry
+- The eight services use 21 MiB of memory where the Java ones used 2738 MiB, and their images are 68 MB instead of 300 MB
 - Runs on Docker Compose and on Kubernetes (Helm, Argo CD), AWS in Terraform
-- Agents work issue → test → PR under `CLAUDE.md`; `make verify` gates contracts, docs, charts and security scans
-- 50+ merged PRs since the rebuild, 4 releases, decision records and retrospectives for every bug that slipped through
+- Agents work issue → test → PR under `CLAUDE.md`; `make verify` gates migrations, docs, charts and dependencies
+- 40+ merged PRs, decision records, and a retrospective for every bug that slipped through
 
 **[oncalendar](https://github.com/chrysaor/oncalendar)** — Rust parser for systemd `OnCalendar=` expressions
 
