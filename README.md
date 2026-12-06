@@ -27,7 +27,7 @@ explicit rules, one verification gate, and human checkpoints where they matter.
 
 ### Experience
 
-- **Mobilus** (Tokyo) — Backend Developer · 2026–
+- **Mobilus** (Tokyo) — Backend Developer · 2026– · voice AI agents for enterprise customers: speech pipeline, LLM agents with guardrails, RAG
 - **Growth xPartners** (Tokyo) — Software Engineer · 2025–2026
 - **Neosapience** (Seoul, AI voice) — Senior Software Engineer · 2022–2025
 - **Influential** — Senior SWE · microservice backend, recommendation system and data pipelines
@@ -37,6 +37,6 @@ explicit rules, one verification gate, and human checkpoints where they matter.
 
 ### Stack
 
-Java/Spring · Python/FastAPI · Rust · Kafka · PostgreSQL · Kubernetes · AWS · Terraform · Claude Code
+Java/Spring · Python/FastAPI · Rust · Kafka · PostgreSQL · Kubernetes · AWS · Terraform · LLM agents · RAG · MCP · Claude Code
 
 📫 [LinkedIn](https://www.linkedin.com/in/jaewoo-kim-84b1a327)
