@@ -13,7 +13,17 @@ explicit rules, one verification gate, and human checkpoints where they matter.
 - Agents work issue → test → PR under `CLAUDE.md`; `make verify` gates migrations, docs, charts and dependencies
 - 40+ merged PRs, decision records, and a retrospective for every bug that slipped through
 
+**[revgate](https://github.com/chrysaor/revgate)** — Rust CLI that tells an agent or a CI job whether a new revision of a Kubernetes Deployment is worse than the one before it
+- Compares the HTTP 5xx rate and the p95 latency of two revisions from OpenTelemetry traces, read from ClickHouse, Grafana Tempo or IMBH
+- Answers with one JSON verdict, a confidence interval and the failing traces as evidence
+
 **[oncalendar](https://github.com/chrysaor/oncalendar)** — Rust parser for systemd `OnCalendar=` expressions
+
+### Open source contributions
+
+**[Asterisk](https://github.com/asterisk/asterisk)** — open source telephony server
+- Reported and fixed two regressions of `res_aeap` since 20.21.0: a crash on disconnect when the read thread errors out ([#2351](https://github.com/asterisk/asterisk/pull/2351)), and every disconnect logged as an unrecoverable read error ([#2353](https://github.com/asterisk/asterisk/pull/2353))
+- Reproduced both under load, 100 concurrent calls, and both are merged to master and to the release branches 20 to 24
 
 ### Experience
 
