@@ -37,6 +37,6 @@ explicit rules, one verification gate, and human checkpoints where they matter.
 
 ### Stack
 
-Java/Spring · Python/FastAPI · Rust · Kafka · PostgreSQL · Kubernetes · Terraform · Claude Code
+Java/Spring · Python/FastAPI · Rust · Kafka · PostgreSQL · Kubernetes · AWS · Terraform · Claude Code
 
 📫 [LinkedIn](https://www.linkedin.com/in/jaewoo-kim-84b1a327)
