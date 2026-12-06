@@ -13,7 +13,7 @@ explicit rules, one verification gate, and human checkpoints where they matter.
 - Agents work issue → test → PR under `CLAUDE.md`; `make verify` gates migrations, docs, charts and dependencies
 - 40+ merged PRs, decision records, and a retrospective for every bug that slipped through
 
-**[revgate](https://github.com/chrysaor/revgate)** — Rust CLI that tells an agent or a CI job whether a new revision of a Kubernetes Deployment is worse than the one before it
+**[revgate](https://github.com/chrysaor/revgate)** — Rust CLI that gates a Kubernetes rollout for agents and CI
 - Compares the HTTP 5xx rate and the p95 latency of two revisions from OpenTelemetry traces, read from ClickHouse, Grafana Tempo or IMBH
 - Answers with one JSON verdict, a confidence interval and the failing traces as evidence
 
