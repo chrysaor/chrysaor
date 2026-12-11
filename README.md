@@ -10,8 +10,11 @@ explicit rules, one verification gate, and human checkpoints where they matter.
 - 8 Rust services in a hexagonal layout on axum and sqlx; sagas, deadlines, outbox and inbox on PostgreSQL in place of Axon; Kafka, Keycloak, OpenTelemetry
 - The eight services use 21 MiB of memory where the Java ones used 2738 MiB, and their images are 68 MB instead of 300 MB
 - Runs on Docker Compose and on Kubernetes (Helm, Argo CD), AWS in Terraform
-- Agents work issue → test → PR under `CLAUDE.md`; `make verify` gates migrations, docs, charts and dependencies
-- 40+ merged PRs, decision records, and a retrospective for every bug that slipped through
+- Agents work issue → test → PR under `CLAUDE.md`; `make verify` gates migrations, docs, charts and dependencies; a retrospective for every bug that slipped through
+
+**[outlast](https://github.com/chrysaor/outlast)** — Rust library for the outbox, inbox, deadlines, sagas and an event store on PostgreSQL
+- For services that run as several processes that can stop at any time: every write commits or rolls back with your own transaction
+- Each guarantee names the test that shows it, and the limits are written down; on [crates.io](https://crates.io/crates/outlast)
 
 **[revgate](https://github.com/chrysaor/revgate)** — Rust CLI that gates a Kubernetes rollout for agents and CI
 - Compares the HTTP 5xx rate and the p95 latency of two revisions from OpenTelemetry traces, read from ClickHouse, Grafana Tempo or IMBH
