@@ -12,7 +12,7 @@ explicit rules, one verification gate, and human checkpoints where they matter.
 - Runs on Docker Compose and on Kubernetes (Helm, Argo CD), AWS in Terraform
 - Agents work issue → test → PR under `CLAUDE.md`; `make verify` gates migrations, docs, charts and dependencies; a retrospective for every bug that slipped through
 
-**[Yuzuriha](https://github.com/chrysaor/yuzuriha)** — Rust library for sharing outbound concurrency across tenants in Tokio
+**[Yuzuriha](https://github.com/chrysaor/yuzuriha)** · [crates.io](https://crates.io/crates/yuzuriha) — Rust library for sharing outbound concurrency across tenants in Tokio
 - Busy tenants can borrow idle slots. Returning tenants regain priority as calls finish, without interrupting work in flight.
 - A separate [TypeScript and V8 experiment](https://github.com/chrysaor/yuzuriha/tree/main/engine) tests deadlines, tool permissions and worker recovery with reviewed code.
 
